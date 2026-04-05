@@ -1,0 +1,211 @@
+*  {margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;}
+
+body {background-color: black;
+    color: white;}
+
+
+
+button {background-color: #2e2e2e;
+    border: none;
+    color: white;
+   padding: 8px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(124, 124, 124, 0.2);
+transition: background-color 0.5s ease-out 0.1s, width 1s linear;
+
+}
+
+
+
+
+.BARRA {width: 200px;
+    float: left;
+    padding: 10px;}
+
+.BARRA ul {list-style: none; }
+
+.BARRA li {margin-bottom: 15px;}
+
+.perfil-header,
+.nova-postagem,
+.postagens {margin-left: 220px;
+    width: 75%;
+    margin-top: 20px;}
+
+.perfil-header {display: flex;
+    justify-content: space-between;
+    align-items: center;}
+
+.perfil-info {display: flex;
+    align-items: center;
+    gap: 15px;}
+
+.usuario {display: flex;
+    gap: 8px;
+    align-items: center;}
+
+.nome,
+.nickname-post {color: #cccccc;}
+
+
+.foto-perfil {width: 80px;
+    height: 80px;
+    border-radius: 50%;}
+
+.nova-postagem {background-color: #171717;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;}
+
+.nova-postagem input {width: 70%;
+    padding: 8px;
+    border-radius: 15px;
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: none;}
+
+.post {background-color: #171717;
+    padding: 13px;
+    margin-bottom: 20px;
+    border-radius: 15px;}
+
+.post-header {display: flex;
+    align-items: center;
+    gap: 10px;}
+
+.foto-post {width: 50px;
+    height: 50px;
+    border-radius: 50%;}
+
+.conteudo-post {display: block;
+    margin-top: 10px;}
+
+.interacoes {display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;}
+
+.botaoazul:hover {
+    background-color: rgb(141, 188, 255); width: 100px;
+}
+
+.curtir:hover{background-color: brown;}
+
+/* ===== LOGIN ===== */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* centraliza vertical */
+}
+
+.login-box {
+    background-color: #171717;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.login-box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 5px;
+    background-color: #3a3a3a;
+    color: white;
+}
+
+.login-box button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.erro {
+    color: red;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: #171717;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3a3a3a;
+    color: white;
+}
+
+.login-box button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.erro {
+    color: red;
+    text-align: center;
+}
+
+.login-box select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3a3a3a;
+    color: white;
+}
+
+/* sucesso cadastro */
+.sucesso {
+    color: lightgreen;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* contador de curtidas */
+.curtidas {
+    margin-left: 10px;
+    color: #aaa;
+    font-size: 14px;
+}
